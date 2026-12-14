@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+*.local
+
+# Vite & Vitest caches
+.vite/
+coverage/
+
+# Editor / OS files
+.DS_Store
+Thumbs.db
+*.log
